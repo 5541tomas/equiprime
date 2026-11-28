@@ -74,6 +74,7 @@ export default function Header({ tree }: { tree: Node[] }) {
           ))}
           <Link href="/brands" className="hidden text-sm font-medium hover:text-leather xl:block">Marcas</Link>
           {christmasOn() && <Link href="/presentes-de-natal" className="text-sm font-semibold text-leather hover:underline">Presentes 🎁</Link>}
+          <Link href="/sobre-nos" className="text-sm font-medium hover:text-leather">Sobre nós</Link>
         </nav>
 
         <div className="ml-auto flex items-center gap-1 sm:gap-2">

@@ -34,6 +34,7 @@ export default function Footer({ tree }: { tree: (Category & { children: Categor
           <div>
             <p className="mb-3 text-sm font-semibold">Ajuda</p>
             <ul className="space-y-2 text-sm text-muted">
+              <li><Link href="/sobre-nos" className="hover:text-ink">Sobre nós</Link></li>
               <li><Link href="/envios" className="hover:text-ink">Envios e devoluções</Link></li>
               <li><Link href="/como-comprar" className="hover:text-ink">Como comprar</Link></li>
               <li><Link href="/revenda" className="hover:text-ink">Revendedores</Link></li>
