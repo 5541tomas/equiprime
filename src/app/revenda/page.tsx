@@ -26,7 +26,7 @@ export default function RevendaPage() {
     <div className="mx-auto grid max-w-6xl gap-12 px-4 py-14 lg:grid-cols-2">
       <div>
         <p className="eyebrow">Revendedores</p>
-        <h1 className="mt-3 font-serif text-5xl leading-tight">Condições para centros hípicos</h1>
+        <h1 className="mt-3 font-serif text-5xl leading-tight">Condições especiais para centros hípicos</h1>
         <ul className="mt-8 space-y-3 text-ink/85">
           <li>✓ Preços de revenda sem IVA visíveis em toda a loja</li>
           <li>✓ Sem encomenda mínima</li>
