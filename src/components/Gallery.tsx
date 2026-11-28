@@ -1,11 +1,21 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import type { Img } from "@/lib/types";
 
 export default function Gallery({ images, title }: { images: Img[]; title: string }) {
   const [i, setI] = useState(0);
+  // quando o cliente escolhe uma cor, mostra a foto dessa cor (evento enviado pelo ProductBuy)
+  useEffect(() => {
+    const onPick = (e: Event) => {
+      const url = (e as CustomEvent<string>).detail;
+      const k = images.findIndex((im) => im.url === url);
+      if (k >= 0) setI(k);
+    };
+    window.addEventListener("equiprime:variant-image", onPick);
+    return () => window.removeEventListener("equiprime:variant-image", onPick);
+  }, [images]);
   const cur = images[i];
   return (
     <div className="min-w-0 lg:sticky lg:top-28 lg:self-start">

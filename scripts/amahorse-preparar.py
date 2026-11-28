@@ -4,8 +4,9 @@ import json, glob, re, sys, os, html as H
 src, out = sys.argv[1], sys.argv[2]
 names = json.load(open(os.path.join(src, "colornames.json")))
 EXCLUDE = {"ETU00006X", "ETW00180"}  # sem descrição / versão antiga com 1 só tamanho (existe a ETW00180N)
-DUPLICATES = {"ETW00037": 164, "ETW03001": 136, "ETU00012": 146}  # já existem na loja (confirmado por foto)
-TO_CONFIRM = {"ETW00128": 40, "ETW00175N": 163}                 # provavelmente iguais — perguntar
+DUPLICATES = {"ETW00037": 164, "ETW03001": 136, "ETU00012": 146,  # já existem na loja (confirmado por foto)
+              "ETW00128": 40, "ETW00175N": 163}                  # muito parecidos com produtos existentes — decisão: não importar
+TO_CONFIRM = {}
 NAMES = {  # produtos que no fornecedor só têm a referência como nome
     "ETU03062": "Luvas de inverno unissexo em polartech com grip",
     "ETW00325": "T-shirt feminina slim fit em algodão",
@@ -53,9 +54,13 @@ def color_pt(n):
         part = re.sub(r"\s*\(\d{2}-\d{4}[A-Z]*\)", "", part).strip()
         words = part.split()
         if all(w in COLOR_WORDS for w in words):
-            parts.append(" ".join(COLOR_WORDS[w] for w in words).capitalize().replace("Preto mate", "Preto mate"))
+            # cor simples: traduz (BLACK → Preto, LIGHT GREY → Cinzento claro)
+            base = [COLOR_WORDS[w] for w in words if w not in ("LIGHT", "DARK", "MATT")]
+            mods = [COLOR_WORDS[w] for w in words if w in ("LIGHT", "DARK", "MATT")]
+            parts.append(" ".join(base + mods).capitalize())
         else:
-            parts.append(" ".join(w.capitalize() if w not in COLOR_WORDS else COLOR_WORDS[w] for w in words))
+            # nome de moda da marca (Navy Blazer, Frost Grey…): mantém-se inteiro, sem meia tradução
+            parts.append(" ".join(w.capitalize() for w in words))
     return " / ".join(parts)
 def category(t):
     l = t.lower()

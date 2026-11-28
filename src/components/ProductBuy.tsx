@@ -48,6 +48,14 @@ export default function ProductBuy({ product, variants }: { product: P; variants
 
   useEffect(() => { setQty(1); setErr(""); }, [vid]);
 
+  // mostrar na galeria a foto da cor escolhida (mesmo antes de escolher o tamanho)
+  const colorKey = groups.find((g) => /^cor/i.test(g.name))?.name;
+  const pickedColor = colorKey ? sel[colorKey] : undefined;
+  useEffect(() => {
+    const img = v?.image_url ?? (pickedColor ? variants.find((x) => x.options?.[colorKey!] === pickedColor)?.image_url : null);
+    if (img) window.dispatchEvent(new CustomEvent("equiprime:variant-image", { detail: img }));
+  }, [v, pickedColor, colorKey, variants]);
+
   const add = async () => {
     if (hasVariants && !v) {
       const missing = groups.find((g) => !sel[g.name]);
