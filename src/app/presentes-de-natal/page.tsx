@@ -40,7 +40,7 @@ export default async function GiftsPage() {
     const ids = slugs.flatMap((s) => { const c = bySlug(s); return c ? descendantIds(cats, c.id) : []; });
     return ids.length ? new Set((await listProducts({ categoryIds: ids })).map((p) => p.id)) : new Set<number>();
   };
-  const [riderIds, horseIds] = await Promise.all([idsOf(["cavaleiro", "acessorios"]), idsOf(["cuidados", "cavalo", "nutricao-e-saude"])]);
+  const [riderIds, horseIds] = await Promise.all([idsOf(["cavaleiro"]), idsOf(["guloseimas-e-brinquedos", "cuidados", "cavalo", "mantas-e-cobrejoes", "nutricao-e-saude"])]);
 
   const forRider = withImg.filter((p) => riderIds.has(p.id)).sort(giftOrder).slice(0, 8);
   const forHorse = withImg.filter((p) => horseIds.has(p.id)).sort(giftOrder).slice(0, 8);
@@ -80,7 +80,7 @@ export default async function GiftsPage() {
           return <Shelf key={b.id} id={b.id} title={b.title} sub={b.sub} items={items} />;
         })}
         {forRider.length > 0 && <Shelf id="cavaleiro" title="Para o cavaleiro" sub="Roupa, toques, luvas e acessórios" items={forRider} more={{ href: "/category/cavaleiro", label: "Ver tudo para o cavaleiro" }} />}
-        {forHorse.length > 0 && <Shelf id="cavalo" title="Para o cavalo" sub="Guloseimas, brinquedos e cuidados" items={forHorse} more={{ href: "/category/cuidados", label: "Ver cuidados e guloseimas" }} />}
+        {forHorse.length > 0 && <Shelf id="cavalo" title="Para o cavalo" sub="Guloseimas, brinquedos e cuidados" items={forHorse} more={{ href: "/category/guloseimas-e-brinquedos", label: "Ver guloseimas e brinquedos" }} />}
 
         <section className="mt-16 rounded-2xl border border-line bg-sand p-8 text-center">
           <h2 className="font-serif text-3xl">Ainda com dúvidas?</h2>
