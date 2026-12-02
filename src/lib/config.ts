@@ -5,7 +5,7 @@ export const STORE = {
   phoneDisplay: "+351 918 540 207",
   email: "geral.equiprime@gmail.com",
   city: "São João da Madeira",
-  shippingCost: 3.9,
+  shippingCost: 4.95,
   freeShippingFrom: 100,
   vat: 0.23,
 };

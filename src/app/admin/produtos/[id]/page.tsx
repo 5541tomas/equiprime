@@ -5,6 +5,7 @@ import Image from "next/image";
 import { use, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { db } from "@/lib/supabase";
+import { refreshStore } from "@/lib/refreshStore";
 import type { Brand, Category, Img } from "@/lib/types";
 
 type V = { id?: number; title: string; price: string; price_promo: string; price_wholesale: string; stock: string; sku: string; active: boolean; _delete?: boolean };
@@ -126,14 +127,16 @@ export default function EditProduct({ params }: { params: Promise<{ id: string }
     await sb.from("product_categories").delete().eq("product_id", pid);
     if (myCats.size) await sb.from("product_categories").insert([...myCats].map((c) => ({ product_id: pid, category_id: c })));
 
+    const live = await refreshStore();
     setBusy(false);
     if (isNew) router.replace(`/admin/produtos/${pid}`);
-    else { setMsg("Guardado ✓ (a loja atualiza em até 5 minutos)"); }
+    else { setMsg(live ? "Guardado ✓ — já está atualizado na loja" : "Guardado ✓ (a loja atualiza em até 5 minutos)"); }
   };
 
   const remove = async () => {
     if (!confirm("Apagar este produto definitivamente? Em alternativa pode só desmarcar “Visível”.")) return;
     await db().from("products").delete().eq("id", Number(id));
+    await refreshStore();
     router.replace("/admin/produtos");
   };
 

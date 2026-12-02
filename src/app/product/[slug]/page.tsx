@@ -3,7 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCategories, getProduct, getReviews, listProducts } from "@/lib/catalog";
 import { STORE } from "@/lib/config";
-import { stripHtml } from "@/lib/format";
+import { euro, stripHtml } from "@/lib/format";
 import ProductBuy from "@/components/ProductBuy";
 import Gallery from "@/components/Gallery";
 import Reviews from "@/components/Reviews";
@@ -111,7 +111,7 @@ export default async function ProductPage({ params }: Props) {
           <details className="mt-4 border-t border-line pt-5">
             <summary className="cursor-pointer list-none text-sm font-semibold uppercase tracking-wider">Envios</summary>
             <p className="mt-3 text-sm text-muted">
-              Envio por CTT para Portugal continental, ilhas e Europa por 3,90 €, grátis em encomendas acima de 100 €. Também pode levantar a encomenda — combinamos consigo por WhatsApp.
+              Envio por CTT para Portugal continental, ilhas e Europa por {euro(STORE.shippingCost)}, grátis em encomendas acima de {euro(STORE.freeShippingFrom)}. Também pode levantar a encomenda — combinamos consigo por WhatsApp.
             </p>
           </details>
         </div>

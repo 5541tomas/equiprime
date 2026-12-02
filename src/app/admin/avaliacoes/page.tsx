@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { db } from "@/lib/supabase";
+import { refreshStore } from "@/lib/refreshStore";
 
 type R = { id: number; author_name: string; rating: number; comment: string; approved: boolean; created_at: string; order_id?: number | null; products: { title: string; slug: string } | null };
 
@@ -11,8 +12,8 @@ export default function AdminReviews() {
   const load = () => db().from("reviews").select("*,products(title,slug)").order("approved").order("created_at", { ascending: false })
     .then(({ data }) => setList((data ?? []) as unknown as R[]));
   useEffect(() => { load(); }, []);
-  const approve = async (r: R, v: boolean) => { await db().from("reviews").update({ approved: v }).eq("id", r.id); load(); };
-  const del = async (r: R) => { if (confirm("Apagar esta avaliação?")) { await db().from("reviews").delete().eq("id", r.id); load(); } };
+  const approve = async (r: R, v: boolean) => { await db().from("reviews").update({ approved: v }).eq("id", r.id); load(); refreshStore(); };
+  const del = async (r: R) => { if (confirm("Apagar esta avaliação?")) { await db().from("reviews").delete().eq("id", r.id); load(); refreshStore(); } };
 
   return (
     <div className="card divide-y divide-line">
