@@ -60,8 +60,8 @@ export default function Header({ tree }: { tree: Node[] }) {
           })}
           <span className="hidden h-4 w-px bg-line xl:block" aria-hidden="true" />
           {/* restantes categorias só quando há espaço (o menu lateral e "Marcas" mostram todas) */}
-          {tree.filter((c) => !["cavaleiro", "acessorios"].includes(c.slug)).slice(0, 4).map((c, i) => (
-            <div key={c.id} className={`group relative ${i < 2 ? "hidden xl:block" : "hidden 2xl:block"}`}>
+          {tree.filter((c) => !["cavaleiro", "acessorios"].includes(c.slug)).slice(0, 2).map((c, i) => (
+            <div key={c.id} className={`group relative ${i < 1 ? "hidden xl:block" : i < 2 ? "hidden min-[1650px]:block" : "hidden"}`}>
               <Link href={`/category/${c.slug}`} className="py-4 text-sm font-medium hover:text-leather">{c.title}</Link>
               {c.children.length > 0 && (
                 <div className="invisible absolute left-0 top-full z-50 min-w-56 rounded-xl border border-line bg-white p-3 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100">
