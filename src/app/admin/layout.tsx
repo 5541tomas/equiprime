@@ -7,6 +7,7 @@ import AuthForm from "@/components/AuthForm";
 
 const NAV = [
   ["/admin", "Encomendas"],
+  ["/admin/visitas", "Visitas"],
   ["/admin/carrinhos", "Carrinhos abandonados"],
   ["/admin/produtos", "Produtos"],
   ["/admin/cupoes", "Cupões"],

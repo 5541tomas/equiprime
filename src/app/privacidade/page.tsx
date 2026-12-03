@@ -16,6 +16,8 @@ export default function Page() {
         <li>Guardar o seu carrinho e, se indicar o seu contacto no checkout e não concluir a encomenda, contactá-lo uma vez para o ajudar a concluí-la;</li>
         <li>Enviar a newsletter, apenas se a subscreveu (pode cancelar a qualquer momento).</li>
       </ul>
+      <h2>Estatísticas de visitas</h2>
+      <p>Contamos as visitas ao site de forma anónima: o navegador guarda um código aleatório que não o identifica, e registamos apenas a página vista, o tipo de dispositivo e o site de onde veio. Não usamos cookies de publicidade nem guardamos o seu endereço IP.</p>
       <h2>Partilha</h2>
       <p>Partilhamos apenas o necessário com os CTT para a entrega. As mensagens de encomenda são trocadas via WhatsApp. Os dados são alojados em servidores na União Europeia.</p>
       <h2>Os seus direitos</h2>

@@ -46,7 +46,7 @@ export default function Header({ tree }: { tree: Node[] }) {
             const sub = col.slug === "moda-equestre" ? tree.find((c) => c.slug === "cavaleiro")?.children ?? [] : [];
             return (
               <div key={col.slug} className="group relative">
-                <Link href={`/colecao/${col.slug}`} className="py-4 text-sm font-semibold hover:text-leather">{col.short}</Link>
+                <Link href={`/colecao/${col.slug}`} className="py-4 text-sm font-medium hover:text-leather">{col.short}</Link>
                 {sub.length > 0 && (
                   <div className="invisible absolute left-0 top-full z-50 min-w-56 rounded-xl border border-line bg-white p-3 opacity-0 shadow-lg transition group-hover:visible group-hover:opacity-100">
                     <Link href={`/colecao/${col.slug}`} className="block rounded-lg px-3 py-2 text-sm font-semibold text-leather hover:bg-sand">Ver toda a coleção</Link>

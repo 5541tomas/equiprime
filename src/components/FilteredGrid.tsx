@@ -3,14 +3,14 @@
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import type { Product } from "@/lib/types";
-import { GROUPS, PRICE_RANGES, effectivePrice, productOptions, sortValues } from "@/lib/facets";
+import { GROUPS, PRICE_RANGES, audience, effectivePrice, productOptions, sortValues } from "@/lib/facets";
 import ProductCard from "./ProductCard";
 import SortSelect from "./SortSelect";
 import { IconX } from "./icons";
 
 type Sel = Record<string, string[]>; // "marca", "preco", "Tamanho", "Cor", …
 
-const PARAM: Record<string, string> = { marca: "marca", preco: "preco", Tamanho: "tamanho", Cor: "cor", Grip: "grip", Sabor: "sabor", Modalidade: "modalidade" };
+const PARAM: Record<string, string> = { para: "para", marca: "marca", preco: "preco", Tamanho: "tamanho", Cor: "cor", Grip: "grip", Sabor: "sabor", Modalidade: "modalidade" };
 
 export default function FilteredGrid({ products, sort, hideBrand }: { products: Product[]; sort?: string; hideBrand?: boolean }) {
   const router = useRouter();
@@ -21,7 +21,7 @@ export default function FilteredGrid({ products, sort, hideBrand }: { products: 
   const LIMIT = 12;
 
   // opções de cada produto calculadas uma vez
-  const enriched = useMemo(() => products.map((p) => ({ p, opts: productOptions(p), price: effectivePrice(p) })), [products]);
+  const enriched = useMemo(() => products.map((p) => ({ p, opts: productOptions(p), price: effectivePrice(p), para: audience(p) })), [products]);
 
   const sel: Sel = useMemo(() => {
     const s: Sel = {};
@@ -31,18 +31,22 @@ export default function FilteredGrid({ products, sort, hideBrand }: { products: 
 
   const facets = useMemo(() => {
     const brandCount = new Map<string, number>();
+    const paraCount = new Map<string, number>();
     const groups: Record<string, Map<string, number>> = {};
-    for (const { p, opts } of enriched) {
+    for (const { p, opts, para } of enriched) {
+      if (para) paraCount.set(para, (paraCount.get(para) ?? 0) + 1);
       if (p.brands?.title) brandCount.set(p.brands.title, (brandCount.get(p.brands.title) ?? 0) + 1);
       for (const [g, vals] of Object.entries(opts)) for (const v of vals) {
         (groups[g] ??= new Map()).set(v, (groups[g].get(v) ?? 0) + 1);
       }
     }
     const priceCount = PRICE_RANGES.map((r) => ({ ...r, n: enriched.filter((e) => e.price >= r.min && e.price < r.max).length }));
-    return { brandCount, groups, priceCount };
+    return { brandCount, paraCount, groups, priceCount };
   }, [enriched]);
 
-  const visible = useMemo(() => enriched.filter(({ p, opts, price }) => {
+  const visible = useMemo(() => enriched.filter(({ p, opts, price, para }) => {
+    // "Unissexo" também aparece quando se escolhe Mulher ou Homem
+    if (sel.para?.length && !sel.para.some((v) => v === para || (para === "Unissexo" && (v === "Mulher" || v === "Homem")))) return false;
     if (sel.marca?.length && !sel.marca.includes(p.brands?.title ?? "")) return false;
     if (sel.preco?.length && !sel.preco.some((k) => { const r = PRICE_RANGES.find((x) => x.key === k); return r && price >= r.min && price < r.max; })) return false;
     for (const g of GROUPS) {
@@ -70,6 +74,12 @@ export default function FilteredGrid({ products, sort, hideBrand }: { products: 
   const activeCount = Object.values(sel).reduce((n, v) => n + v.length, 0);
 
   const sections: { key: string; title: string; items: { value: string; label: string; n: number }[]; chips?: boolean }[] = [];
+  // só mostra "Para" quando há pelo menos 2 públicos e a maioria dos artigos tem público definido
+  const withPara = [...facets.paraCount.values()].reduce((a, b) => a + b, 0);
+  if (facets.paraCount.size > 1 && withPara >= enriched.length * 0.5) {
+    const ORDER = ["Mulher", "Homem", "Unissexo", "Criança"];
+    sections.push({ key: "para", title: "Para", chips: true, items: ORDER.filter((v) => facets.paraCount.has(v)).map((v) => ({ value: v, label: v, n: facets.paraCount.get(v)! })) });
+  }
   if (!hideBrand && facets.brandCount.size > 1)
     sections.push({ key: "marca", title: "Marca", items: [...facets.brandCount].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([v, n]) => ({ value: v, label: v, n })) });
   for (const g of GROUPS) {

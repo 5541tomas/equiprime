@@ -26,7 +26,7 @@ export default function Footer({ tree }: { tree: (Category & { children: Categor
           <div>
             <p className="mb-3 text-sm font-semibold">Loja</p>
             <ul className="space-y-2 text-sm text-muted">
-              {COLLECTIONS.map((c) => (<li key={c.slug}><Link href={`/colecao/${c.slug}`} className="font-medium text-ink hover:underline">{c.title}</Link></li>))}
+              {COLLECTIONS.map((c) => (<li key={c.slug}><Link href={`/colecao/${c.slug}`} className="hover:text-ink">{c.title}</Link></li>))}
               {tree.slice(0, 6).map((c) => (<li key={c.id}><Link href={`/category/${c.slug}`} className="hover:text-ink">{c.title}</Link></li>))}
               <li><Link href="/brands" className="hover:text-ink">Marcas</Link></li>
             </ul>
@@ -37,7 +37,7 @@ export default function Footer({ tree }: { tree: (Category & { children: Categor
               <li><Link href="/sobre-nos" className="hover:text-ink">Sobre nós</Link></li>
               <li><Link href="/envios" className="hover:text-ink">Envios e devoluções</Link></li>
               <li><Link href="/como-comprar" className="hover:text-ink">Como comprar</Link></li>
-              <li><Link href="/revenda" className="hover:text-ink">Revendedores</Link></li>
+              <li><Link href="/revenda" className="hover:text-ink">Parcerias</Link></li>
               <li><Link href="/termos" className="hover:text-ink">Termos e condições</Link></li>
               <li><Link href="/privacidade" className="hover:text-ink">Política de privacidade</Link></li>
               <li><a href="https://www.livroreclamacoes.pt" target="_blank" rel="noopener" className="hover:text-ink">Livro de reclamações</a></li>

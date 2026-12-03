@@ -66,3 +66,13 @@ export const PRICE_RANGES = [
   { key: "50-100", label: "50 € – 100 €", min: 50, max: 100 },
   { key: "100+", label: "Mais de 100 €", min: 100, max: Infinity },
 ];
+
+/** Para quem é o artigo de vestuário (a partir do nome): Mulher, Homem, Unissexo ou Criança. */
+export function audience(p: Pick<Product, "title">): string | null {
+  const t = strip(p.title);
+  if (/\b(crianca|infantil|junior|kids?)\b/.test(t) && !/\badulto\b/.test(t)) return "Criança";
+  if (/\bunissexo\b/.test(t)) return "Unissexo";
+  if (/\b(feminin[oa]s?|mulher|senhora|amazona|ladies)\b/.test(t)) return "Mulher";
+  if (/\b(masculin[oa]s?|homem|men)\b/.test(t)) return "Homem";
+  return null;
+}

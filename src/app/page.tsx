@@ -211,11 +211,11 @@ export default async function Home() {
       <section className="mx-auto max-w-7xl px-4 pt-16">
         <div className="grid items-center gap-8 rounded-2xl border border-line bg-sand p-8 md:grid-cols-[1fr_auto] md:p-12">
           <div>
-            <p className="eyebrow">Revendedores</p>
-            <h2 className="mt-2 font-serif text-4xl">Tem uma loja ou centro hípico?</h2>
-            <p className="mt-3 max-w-xl text-muted">Crie uma conta de revenda e, após aprovação, veja os preços profissionais sem IVA em toda a loja.</p>
+            <p className="eyebrow">Parcerias</p>
+            <h2 className="mt-2 font-serif text-4xl">Tem um centro hípico?</h2>
+            <p className="mt-3 max-w-xl text-muted">Condições exclusivas para centros hípicos e profissionais — e vantagens também para os seus alunos.</p>
           </div>
-          <Link href="/revenda" className="btn">Pedir conta de revenda</Link>
+          <Link href="/revenda" className="btn">Conhecer as parcerias</Link>
         </div>
       </section>
     </>

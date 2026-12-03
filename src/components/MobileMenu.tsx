@@ -153,7 +153,7 @@ export default function MobileMenu({ tree, open, onClose }: { tree: Node[]; open
           </div>
           <div className="space-y-1 px-5 pb-6 pt-3 text-sm">
             <Link href="/sobre-nos" onClick={onClose} className="block py-1.5 font-medium text-ink">Sobre nós</Link>
-            <Link href="/revenda" onClick={onClose} className="block py-1.5 text-muted hover:text-ink">Revendedores</Link>
+            <Link href="/revenda" onClick={onClose} className="block py-1.5 text-muted hover:text-ink">Parcerias</Link>
             <Link href="/envios" onClick={onClose} className="block py-1.5 text-muted hover:text-ink">Envios e devoluções</Link>
             <Link href="/como-comprar" onClick={onClose} className="block py-1.5 text-muted hover:text-ink">Como comprar</Link>
           </div>
