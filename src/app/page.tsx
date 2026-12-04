@@ -8,6 +8,8 @@ import { IconTruck, IconWhatsApp } from "@/components/icons";
 import { CHRISTMAS, christmasOn } from "@/lib/campaign";
 import { COLLECTIONS, collectionCover } from "@/lib/collections";
 import VoucherBanner from "@/components/VoucherBanner";
+
+export const metadata = { alternates: { canonical: "/" } };
 import { isVoucherSlug } from "@/lib/voucher";
 
 export const revalidate = 300;

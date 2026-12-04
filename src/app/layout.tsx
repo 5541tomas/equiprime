@@ -8,6 +8,7 @@ import CartDrawer from "@/components/CartDrawer";
 import WelcomeOffer from "@/components/WelcomeOffer";
 import VisitTracker from "@/components/VisitTracker";
 import { STORE } from "@/lib/config";
+import { ldJson } from "@/lib/seo";
 import { getCategories } from "@/lib/catalog";
 import { categoryTree } from "@/lib/catalog";
 
@@ -19,7 +20,8 @@ export const metadata: Metadata = {
   title: { default: "Equi Prime — Moda Equestre e Mimos para o Cavalo", template: "%s | Equi Prime" },
   description:
     "Moda equestre (Pomme, Maximilian Equestrian, Equestro) e mimos para o cavalo (Likit, Stud Muffins, Horslyx), além de equipamento e cuidados. Envios para Portugal, ilhas e Europa.",
-  openGraph: { siteName: "Equi Prime", locale: "pt_PT", type: "website" },
+  openGraph: { siteName: "Equi Prime", locale: "pt_PT", type: "website", url: "/", images: [{ url: "/brand/logo.png", alt: "Equi Prime" }] },
+  verification: { google: process.env.GOOGLE_SITE_VERIFICATION || undefined },
   icons: { icon: "/brand/icon.png" },
 };
 
@@ -30,6 +32,13 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="pt-PT" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen">
+        <script type="application/ld+json" dangerouslySetInnerHTML={ldJson([
+          { "@context": "https://schema.org", "@type": "Organization", name: "Equi Prime", url: STORE.url, logo: `${STORE.url}/brand/logo.png`,
+            email: STORE.email, contactPoint: { "@type": "ContactPoint", telephone: STORE.phoneDisplay.replace(/\s/g, ""), contactType: "customer service", availableLanguage: "Portuguese" },
+            address: { "@type": "PostalAddress", addressLocality: "São João da Madeira", addressCountry: "PT" } },
+          { "@context": "https://schema.org", "@type": "WebSite", name: "Equi Prime", url: STORE.url, inLanguage: "pt-PT",
+            potentialAction: { "@type": "SearchAction", target: `${STORE.url}/catalog?q={search_term_string}`, "query-input": "required name=search_term_string" } },
+        ])} />
         <StoreProvider>
           <Header tree={tree} />
           <main>{children}</main>

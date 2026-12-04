@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getCategories, getProduct, getReviews, listProducts } from "@/lib/catalog";
 import { STORE } from "@/lib/config";
+import { breadcrumbLd, ldJson } from "@/lib/seo";
 import { euro, stripHtml } from "@/lib/format";
 import ProductBuy from "@/components/ProductBuy";
 import Gallery from "@/components/Gallery";
@@ -81,7 +82,12 @@ export default async function ProductPage({ params }: Props) {
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-8">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(jsonLd)} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={ldJson(breadcrumbLd([
+        ...(parentCat ? [{ name: parentCat.title, path: `/category/${parentCat.slug}` }] : []),
+        ...(mainCat ? [{ name: mainCat.title, path: `/category/${mainCat.slug}` }] : []),
+        { name: p.title, path: `/product/${p.slug}` },
+      ]))} />
       <nav className="mb-6 text-xs text-muted" aria-label="Navegação estrutural">
         <Link href="/" className="hover:text-ink">Início</Link>
         {parentCat && <> / <Link href={`/category/${parentCat.slug}`} className="hover:text-ink">{parentCat.title}</Link></>}
