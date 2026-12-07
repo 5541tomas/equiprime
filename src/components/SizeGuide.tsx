@@ -13,7 +13,7 @@ export function sizeGuideKind(title: string): Kind | null {
   if (/luva/.test(t)) return "maos";
   if (/manta|cobrejao|suadouro|protetor de dorso|orelheira|cabecada|cabecao|redea|caneleira|cloche|boleto|ligadura/.test(t)) return "cavalo";
   if (/meia|bota|polaina/.test(t)) return "pes";
-  if (/calca|camisola|sweat|pullover|polo|t-shirt|tshirt|casaco|impermeavel|colete|blusa|camisa/.test(t)) return "roupa";
+  if (/calca|camisola|sweat|pullover|polo|t-shirt|tshirt|casaco|impermeavel|colete|blusa|camisa|hoodie|top tecnico|macacao/.test(t)) return "roupa";
   return null;
 }
 
