@@ -9,8 +9,10 @@ from concurrent.futures import ThreadPoolExecutor
 BASE = os.environ.get("SUPABASE_URL", "https://pspwfnkmmxlkupxqipqs.supabase.co")
 KEY = os.environ.get("SUPABASE_KEY", "proxy-injected")
 H = {"apikey": KEY, "Content-Type": "application/json", "Prefer": "return=representation"}
-DATA = os.path.join(os.path.dirname(__file__), "..", "conteudo", "adocarmo", "importar.json")
-BRAND_SLUG = "maximilian-equestrian"
+# uso: adocarmo-importar.py [pasta-em-conteudo] [slug-da-marca] [--publicar]
+ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
+DATA = os.path.join(os.path.dirname(__file__), "..", "conteudo", ARGS[0] if ARGS else "adocarmo", "importar.json")
+BRAND_SLUG = ARGS[1] if len(ARGS) > 1 else "maximilian-equestrian"
 
 def req(method, path, body=None, headers=None):
     r = urllib.request.Request(BASE + "/rest/v1" + path, method=method, headers=headers or H,

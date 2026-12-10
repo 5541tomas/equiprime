@@ -1,0 +1,1606 @@
+{
+ "products": [
+  {
+   "slug": "bone-lemieux",
+   "title": "Boné LeMieux",
+   "description": "<p>Um look leve e sofisticado, ideal para o dia a dia. O boné de beisebol LeMieux Mesh é feito de um tecido super respirável e sem costuras, com aberturas para o manter fresco.<br />Acabamento com detalhes subtis LeMieux, aba curva e fecho ajustável na parte traseira para um ajuste perfeito.</p>",
+   "excerpt": "Um look leve e sofisticado, ideal para o dia a dia.",
+   "price": 23.03,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_baseballcap_navymesh_hr.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/lm_baseballcap_navy_hr.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/lm_baseballcap_grey_hr.webp"
+   ],
+   "categories": [
+    7
+   ],
+   "variants": [
+    {
+     "title": "Azul-marinho",
+     "options": {
+      "Cor": "Azul-marinho"
+     },
+     "sku": "ADC-12611",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_baseballcap_navymesh_hr.jpg",
+     "stock": null
+    },
+    {
+     "title": "Cinza",
+     "options": {
+      "Cor": "Cinza"
+     },
+     "sku": "ADC-12610",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_baseballcap_grey_hr.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    12611,
+    12609,
+    12610
+   ]
+  },
+  {
+   "slug": "cabecao-com-guia-vogue-lemieux",
+   "title": "Cabeção com Guia Vogue LeMieux",
+   "description": "<p>Mime o seu cavalo ou pónei no estilo distinto da LeMieux com esta coleira macia, com inserções de lã nas bochechas, na tira da nuca e na focinheira.</p>\n<p>As inserções de lã supermacias têm uma dupla função: garantem uma distribuição uniforme da pressão e estão equipadas com acolchoamento extra para o máximo conforto. As tiras das bochechas são forradas com lã para eliminar a fricção na pele do seu cavalo. Além de elegante, é prática e multiajustável na guia e na tira da nuca (ajustável em ambos os lados), com um clipe de gatilho para facilitar a utilização.</p>\n<p>Cada coleira Vogue vem com uma trela de 1,8 m na mesma cor.</p>",
+   "excerpt": "Mime o seu cavalo ou pónei no estilo distinto da LeMieux com esta coleira macia, com inserções de lã nas bochechas, na tira da nuca e na focinheira.",
+   "price": 45.23,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/IT06998_lifestyle.webp",
+    "https://www.adocarmo.pt/imagens/produtos/IT06998.webp",
+    "https://www.adocarmo.pt/imagens/produtos/_g0a6329.webp",
+    "https://www.adocarmo.pt/imagens/produtos/au25day4_12842.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06994_lifestyle_vogueheadcollarandleadrope_cranberry_8.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06886_product_headcollar_benetton_1.webp"
+   ],
+   "categories": [
+    11
+   ],
+   "variants": [
+    {
+     "title": "Preto / Full",
+     "options": {
+      "Cor": "Preto",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13298",
+     "image": "https://www.adocarmo.pt/imagens/produtos/_g0a6329.webp",
+     "stock": null
+    },
+    {
+     "title": "Juniper / Cob",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13299",
+     "image": "https://www.adocarmo.pt/imagens/produtos/IT06998_lifestyle.webp",
+     "stock": null
+    },
+    {
+     "title": "Juniper / Full",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13299",
+     "image": "https://www.adocarmo.pt/imagens/produtos/IT06998_lifestyle.webp",
+     "stock": null
+    },
+    {
+     "title": "Damson / Cob",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13301",
+     "image": "https://www.adocarmo.pt/imagens/produtos/au25day4_12842.webp",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / Full",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13302",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06994_lifestyle_vogueheadcollarandleadrope_cranberry_8.webp",
+     "stock": null
+    },
+    {
+     "title": "Benetton Blue / Full",
+     "options": {
+      "Cor": "Benetton Blue",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13303",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06886_product_headcollar_benetton_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13298,
+    13299,
+    13301,
+    13302,
+    13303
+   ]
+  },
+  {
+   "slug": "cabecao-logo-lemieux",
+   "title": "Cabeção Logo LeMieux",
+   "description": "<p>Incremente o seu look do dia a dia com esta excelente relação qualidade/preço para a coleira com o logótipo da LeMieux. A fita de nylon resistente e durável é tecida com o logótipo da LeMieux num design jacquard.</p>\n<p>Múltiplos pontos de regulação na guia e na peça de cabeça garantem um ajuste seguro, enquanto a presilha de gatilho na garganta é super fácil de utilizar.</p>\n<p>O acolchoamento em malha respirável e de secagem rápida oferece um conforto extra na nuca e na açaime.</p>\n<p>Cabo de guia não incluído - combine com qualquer cabo de guia da LeMieux.</p>\n<p>Adicione um capacete destacável da LeMieux para maior tranquilidade.</p>",
+   "excerpt": "Incremente o seu look do dia a dia com esta excelente relação qualidade/preço para a coleira com o logótipo da LeMieux.",
+   "price": 38.57,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_31.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06197_product_logoheadcollar_lagoon_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06196_lifestyle_logoheadcollar_navy_2.webp"
+   ],
+   "categories": [
+    11
+   ],
+   "variants": [
+    {
+     "title": "Mimosa / Cob",
+     "options": {
+      "Cor": "Mimosa",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13350",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Mimosa / Full",
+     "options": {
+      "Cor": "Mimosa",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13350",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_1.webp",
+     "stock": 0
+    },
+    {
+     "title": "Lagoon / Cob",
+     "options": {
+      "Cor": "Lagoon",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13352",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_31.webp",
+     "stock": null
+    },
+    {
+     "title": "Lagoon / Full",
+     "options": {
+      "Cor": "Lagoon",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13352",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06198_lifestyle_logoheadcollar_mimosa_31.webp",
+     "stock": null
+    },
+    {
+     "title": "Azul-marinho / Cob",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13353",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06196_lifestyle_logoheadcollar_navy_2.webp",
+     "stock": null
+    },
+    {
+     "title": "Azul-marinho / Full",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13353",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06196_lifestyle_logoheadcollar_navy_2.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13350,
+    13352,
+    13353
+   ]
+  },
+  {
+   "slug": "cabecao-versailles-lemieux",
+   "title": "Cabeção Versailles LeMieux",
+   "description": "<p>Lidere com luxo com a nossa Coleira Versailles, lindamente confecionada.</p>\n<p>Ofereça ao seu cavalo um conforto incomparável com esta trela macia. É concebida com inserções acolchoadas em veludo na guia, nas bochechas e na focinheira, garantindo uma distribuição uniforme da pressão para o máximo conforto.</p>\n<p>A coleira é multiajustável em ambos os lados, na trela e na trela. As fivelas e os fechos de zinco niquelado e os bordados LeMieux acrescentam estilo à linha.</p>\n<p>A Coleira Versailles não vem com guia, por isso escolha a sua da nossa coleção colorida.</p>",
+   "excerpt": "Lidere com luxo com a nossa Coleira Versailles, lindamente confecionada.",
+   "price": 49.95,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/au25day5_07027.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06972_product_versaillesheadcollar_cranberry_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06740_lifestyle_versaillesheadcollar_mimosa_2.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06738_lifestyle_versaillesheadcollar_aqua_1_1_.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06715_lifestyle_versaillesheadcollar_black_1.webp"
+   ],
+   "categories": [
+    11
+   ],
+   "variants": [
+    {
+     "title": "Cranberry / Cob",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13365",
+     "image": "https://www.adocarmo.pt/imagens/produtos/au25day5_07027.webp",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / Full",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13365",
+     "image": "https://www.adocarmo.pt/imagens/produtos/au25day5_07027.webp",
+     "stock": null
+    },
+    {
+     "title": "Mimosa / Cob",
+     "options": {
+      "Cor": "Mimosa",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13367",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06740_lifestyle_versaillesheadcollar_mimosa_2.webp",
+     "stock": null,
+     "price": 52.69,
+     "price_promo": null
+    },
+    {
+     "title": "Mimosa / Full",
+     "options": {
+      "Cor": "Mimosa",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13367",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06740_lifestyle_versaillesheadcollar_mimosa_2.webp",
+     "stock": null,
+     "price": 52.69,
+     "price_promo": null
+    },
+    {
+     "title": "Aqua / Full",
+     "options": {
+      "Cor": "Aqua",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13369",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06738_lifestyle_versaillesheadcollar_aqua_1_1_.webp",
+     "stock": null,
+     "price": 52.69,
+     "price_promo": null
+    },
+    {
+     "title": "Preto / Cob",
+     "options": {
+      "Cor": "Preto",
+      "Tamanho": "Cob"
+     },
+     "sku": "ADC-13370",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06715_lifestyle_versaillesheadcollar_black_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Preto / Full",
+     "options": {
+      "Cor": "Preto",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13370",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06715_lifestyle_versaillesheadcollar_black_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13365,
+    13367,
+    13369,
+    13370
+   ]
+  },
+  {
+   "slug": "calcas-de-equitacao-crianca-mini-pull-on-lemieux",
+   "title": "Calças de Equitação Criança Mini Pull On LeMieux",
+   "description": "<p>Os cavaleiros ativos estarão confortáveis ??na sela usando estas Mini Calças Pull-On. O tecido leve e técnico utiliza uma tecnologia de absorção de suor que afasta o excesso de humidade da pele, mantendo os cavaleiros Mini frescos e secos enquanto suam.</p>\n<p>O tecido elástico em quatro direções e o design sem costuras proporcionam liberdade de movimentos, enquanto o cós elástico garante um ajuste seguro, com suporte e conforto. Existem dois bolsos elásticos de cada lado para manter os seus pertences seguros sem atrapalhar durante a cavalgada, no pátio ou apenas para uso diário.</p>\n<p>Para maior segurança na sela, adicionámos um padrão de silicone no assento que proporciona uma aderência excecional. Por fim, o design cónico na parte inferior das pernas proporciona um conforto extra, consolidando estas calças como um item essencial para os cavaleiros Mini que desejam melhorar as suas habilidades de equitação.</p>",
+   "excerpt": "Os cavaleiros ativos estarão confortáveis ??na sela usando estas Mini Calças Pull-On.",
+   "price": 45.23,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/202510171120193.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025101711201921.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025101711201954.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025101711201934.webp"
+   ],
+   "categories": [
+    13,
+    14
+   ],
+   "variants": [
+    {
+     "title": "Azul-marinho / 3-4 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "3-4 anos"
+     },
+     "sku": "ADC-13295",
+     "image": "https://www.adocarmo.pt/imagens/produtos/202510171120193.webp",
+     "stock": null
+    },
+    {
+     "title": "Azul-marinho / 5-6 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "5-6 anos"
+     },
+     "sku": "ADC-13295",
+     "image": "https://www.adocarmo.pt/imagens/produtos/202510171120193.webp",
+     "stock": 0
+    },
+    {
+     "title": "Azul-marinho / 7-8 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "7-8 anos"
+     },
+     "sku": "ADC-13295",
+     "image": "https://www.adocarmo.pt/imagens/produtos/202510171120193.webp",
+     "stock": 0
+    }
+   ],
+   "source": [
+    13295
+   ]
+  },
+  {
+   "slug": "calcas-de-equitacao-crianca-young-rider-orla-pull-on-lemieux",
+   "title": "Calças de Equitação Criança Young Rider Orla Pull On LeMieux",
+   "description": "<p>Os cavaleiros ativos estarão confortáveis ??no selim usando estes Pull Ons campeões de vendas.</p>\n<p>O tecido leve e técnico utiliza uma tecnologia de absorção do suor que afasta o excesso de humidade da pele, mantendo os jovens cavaleiros frescos e secos enquanto transpiram. Os práticos bolsos para as pernas são um ótimo lugar para guardar pequenos artigos enquanto pedala.</p>\n<p>O tecido elástico em quatro direções e o design sem costuras proporcionam liberdade de movimentos, enquanto o cós elástico garante um ajuste seguro, com suporte e conforto. A aderência total do assento oferece segurança no selim, enquanto o design cónico da parte inferior da perna reduz o volume sob as botas para maior conforto.</p>",
+   "excerpt": "Os cavaleiros ativos estarão confortáveis ??no selim usando estes Pull Ons campeões de vendas.",
+   "price": 60.35,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_001.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_002.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_003.webp",
+    "https://www.adocarmo.pt/imagens/produtos/au25_yr_03171_damnson.webp",
+    "https://www.adocarmo.pt/imagens/produtos/colourit07328_studio_youngriderorlapullons_rosemary_001.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it05865_studio_youngriderorlapullon_navy_0002.webp"
+   ],
+   "categories": [
+    13,
+    14
+   ],
+   "variants": [
+    {
+     "title": "Rosemary / 9-10 anos",
+     "options": {
+      "Cor": "Rosemary",
+      "Tamanho": "9-10 anos"
+     },
+     "sku": "ADC-13372",
+     "image": "https://www.adocarmo.pt/imagens/produtos/colourit07328_studio_youngriderorlapullons_rosemary_001.webp",
+     "stock": null
+    },
+    {
+     "title": "Rosemary / 11-12 anos",
+     "options": {
+      "Cor": "Rosemary",
+      "Tamanho": "11-12 anos"
+     },
+     "sku": "ADC-13372",
+     "image": "https://www.adocarmo.pt/imagens/produtos/colourit07328_studio_youngriderorlapullons_rosemary_001.webp",
+     "stock": 0
+    },
+    {
+     "title": "Rosemary / 13-14 anos",
+     "options": {
+      "Cor": "Rosemary",
+      "Tamanho": "13-14 anos"
+     },
+     "sku": "ADC-13372",
+     "image": "https://www.adocarmo.pt/imagens/produtos/colourit07328_studio_youngriderorlapullons_rosemary_001.webp",
+     "stock": 0
+    },
+    {
+     "title": "Damson / 7-8 anos",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "7-8 anos"
+     },
+     "sku": "ADC-13375",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_001.webp",
+     "stock": null
+    },
+    {
+     "title": "Damson / 9-10 anos",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "9-10 anos"
+     },
+     "sku": "ADC-13375",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_001.webp",
+     "stock": null
+    },
+    {
+     "title": "Damson / 11-12 anos",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "11-12 anos"
+     },
+     "sku": "ADC-13375",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_001.webp",
+     "stock": null
+    },
+    {
+     "title": "Damson / 13-14 anos",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "13-14 anos"
+     },
+     "sku": "ADC-13375",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07325_studio_youngriderorlapullons_damson_001.webp",
+     "stock": 0
+    },
+    {
+     "title": "Azul-marinho / 7-8 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "7-8 anos"
+     },
+     "sku": "ADC-13379",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it05865_studio_youngriderorlapullon_navy_0002.webp",
+     "stock": null
+    },
+    {
+     "title": "Azul-marinho / 9-10 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "9-10 anos"
+     },
+     "sku": "ADC-13379",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it05865_studio_youngriderorlapullon_navy_0002.webp",
+     "stock": 0
+    },
+    {
+     "title": "Azul-marinho / 13-14 anos",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "13-14 anos"
+     },
+     "sku": "ADC-13379",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it05865_studio_youngriderorlapullon_navy_0002.webp",
+     "stock": 0
+    }
+   ],
+   "source": [
+    13372,
+    13375,
+    13379
+   ]
+  },
+  {
+   "slug": "guia-leadrope-lemieux",
+   "title": "Guia Leadrope LeMieux",
+   "description": "<p>Fabricada em polialgodão entrançado super resistente, esta corda de 2 m é ideal para dar um toque de cor divertido ao guiar ou prender o seu cavalo.</p>\n<p>Representa um excelente valor para o dia a dia, seja no pátio ou em viagens. Possui um clipe de gatilho em metal resistente e acessórios de alta qualidade para maior resistência e durabilidade.</p>\n<p>A versátil opção de cores em dois tons foi concebida para combinar com a sua coleção LeMieux.</p>",
+   "excerpt": "Fabricada em polialgodão entrançado super resistente, esta corda de 2 m é ideal para dar um toque de cor divertido ao guiar ou prender o seu cavalo.",
+   "price": 12.05,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it06986_poly_cotton_lead_rope_juniper_01.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06985_poly_cotton_lead_rope_rosemary_01.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lemieux_leadrope_in_mimosa_from_rb_equestrian.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06885_product_polycottonleadrope_iceblue_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06883_product_polycottonleadrope_huntergreen_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06882_product_polycottonleadrope_chilli_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06884_product_polycottonleadrope_bennetonblue_1.webp"
+   ],
+   "categories": [
+    11
+   ],
+   "variants": [
+    {
+     "title": "Juniper",
+     "options": {
+      "Cor": "Juniper"
+     },
+     "sku": "ADC-13356",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06986_poly_cotton_lead_rope_juniper_01.webp",
+     "stock": null
+    },
+    {
+     "title": "Rosemary",
+     "options": {
+      "Cor": "Rosemary"
+     },
+     "sku": "ADC-13357",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06985_poly_cotton_lead_rope_rosemary_01.webp",
+     "stock": null
+    },
+    {
+     "title": "Mimosa",
+     "options": {
+      "Cor": "Mimosa"
+     },
+     "sku": "ADC-13358",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lemieux_leadrope_in_mimosa_from_rb_equestrian.webp",
+     "stock": null
+    },
+    {
+     "title": "Ice Blue",
+     "options": {
+      "Cor": "Ice Blue"
+     },
+     "sku": "ADC-13359",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06885_product_polycottonleadrope_iceblue_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Hunter Green",
+     "options": {
+      "Cor": "Hunter Green"
+     },
+     "sku": "ADC-13360",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06883_product_polycottonleadrope_huntergreen_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Chilli",
+     "options": {
+      "Cor": "Chilli"
+     },
+     "sku": "ADC-13361",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06882_product_polycottonleadrope_chilli_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Benetton Blue",
+     "options": {
+      "Cor": "Benetton Blue"
+     },
+     "sku": "ADC-13362",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06884_product_polycottonleadrope_bennetonblue_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13356,
+    13357,
+    13358,
+    13359,
+    13360,
+    13361,
+    13362
+   ]
+  },
+  {
+   "slug": "hobby-horse-chancer-lemieux",
+   "title": "Hobby Horse Chancer LeMieux",
+   "description": "<p>Vamos! Prepare-se para cavalgar com Earl, nosso ousado e poderoso Cavalo de Hobby cinza.</p>\n<p>Sua história imaginária cativante certamente vai inspirar sua próxima aventura. Earl (também conhecido como Earl Grey) é o cavalo de hacking definitivo. Um verdadeiro cavalheiro, ele enfrenta todos os terrenos com naturalidade. Earl podia galopar colinas onduladas e explorar florestas antigas por horas a fio. Ele é um cavalo nobre e fiel que sonha em ser o cavalo preferido de um príncipe ou princesa enquanto cavalgam para a aventura.</p>\n<p>Completa com uma cabeça realista, crina trançada e uma boca em forma de gancho e laço para segurar nossos acessórios combinando; este brinquedo clássico lindamente acabado à mão tem um bastão de madeira destacável que tem o comprimento ideal para todas as aventuras da Hobby Horse.</p>\n<p>Acessórios combinando também estão disponíveis para dar ao Hobby Horse Earl o visual dos seus sonhos.</p>\n<p>Adequado para idades de 3+</p>",
+   "excerpt": "Vamos!",
+   "price": 84.95,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it04383_product_hobbyhorse_chancer_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it04383_lifestyle_hobbyhorse_chancer_1.webp"
+   ],
+   "categories": [
+    7
+   ],
+   "variants": [],
+   "source": [
+    13819
+   ]
+  },
+  {
+   "slug": "hobby-horse-earl-lemieux",
+   "title": "Hobby Horse Earl LeMieux",
+   "description": "<p>Vamos! Prepare-se para cavalgar com Earl, nosso ousado e poderoso Cavalo de Hobby cinza.</p>\n<p>Sua história imaginária cativante certamente vai inspirar sua próxima aventura. Earl (também conhecido como Earl Grey) é o cavalo de hacking definitivo. Um verdadeiro cavalheiro, ele enfrenta todos os terrenos com naturalidade. Earl podia galopar colinas onduladas e explorar florestas antigas por horas a fio. Ele é um cavalo nobre e fiel que sonha em ser o cavalo preferido de um príncipe ou princesa enquanto cavalgam para a aventura.</p>\n<p>Completa com uma cabeça realista, crina trançada e uma boca em forma de gancho e laço para segurar nossos acessórios combinando; este brinquedo clássico lindamente acabado à mão tem um bastão de madeira destacável que tem o comprimento ideal para todas as aventuras da Hobby Horse.</p>\n<p>Acessórios combinando também estão disponíveis para dar ao Hobby Horse Earl o visual dos seus sonhos.</p>\n<p>Adequado para idades de 3+</p>",
+   "excerpt": "Vamos!",
+   "price": 84.95,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it07111_product_hobbyhorse_earl_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07111_lifestyle_hobbyhorse_earl_8.webp"
+   ],
+   "categories": [
+    7
+   ],
+   "variants": [],
+   "source": [
+    13818
+   ]
+  },
+  {
+   "slug": "ligaduras-classic-polo-lemieux",
+   "title": "Ligaduras Classic Polo LeMieux",
+   "description": "<p>Protect and support your horse’s legs during exercise the traditional way with our improved luxury fleece bandages. These premium fleece exercise bandages are made from the highest quality fleece to avoid pilling.</p>\n<p>They can be used on their own or with LeMieux under bandage pads for extra protection.</p>\n<p>LeMieux polo bandages come in two sizes and are sold in a set of four within a zipped case.</p>\n<p>Pony: 2.45m length</p>\n<p>Full: 3.8m length</p>\n<p>Classic Polo Bandages are designed to coordinate with LeMieux saddle pads and fly hoods for a truly eye-catching matching look.</p>",
+   "excerpt": "Protect and support your horse’s legs during exercise the traditional way with our improved luxury fleece bandages.",
+   "price": 24.66,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_plum_hr3000x4000.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_chillired_hr3000x4000.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it04090_product_classicpolobandages_fern_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_mulberry_hr3000x4000.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025101717372875.webp"
+   ],
+   "categories": [
+    29
+   ],
+   "variants": [
+    {
+     "title": "Plum / Full",
+     "options": {
+      "Cor": "Plum",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13337",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_plum_hr3000x4000.webp",
+     "stock": null
+    },
+    {
+     "title": "Chilli / Full",
+     "options": {
+      "Cor": "Chilli",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13338",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_chillired_hr3000x4000.webp",
+     "stock": null,
+     "price": 22.8,
+     "price_promo": null
+    },
+    {
+     "title": "Fern / Full",
+     "options": {
+      "Cor": "Fern",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13339",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it04090_product_classicpolobandages_fern_1.webp",
+     "stock": null,
+     "price": 26.9,
+     "price_promo": null
+    },
+    {
+     "title": "Mulberry / Full",
+     "options": {
+      "Cor": "Mulberry",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13341",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_polobandages_mulberry_hr3000x4000.webp",
+     "stock": null
+    },
+    {
+     "title": "Sienna / Full",
+     "options": {
+      "Cor": "Sienna",
+      "Tamanho": "Full"
+     },
+     "sku": "ADC-13342",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025101717372875.webp",
+     "stock": null,
+     "price": 22.8,
+     "price_promo": null
+    }
+   ],
+   "source": [
+    13337,
+    13338,
+    13339,
+    13341,
+    13342
+   ]
+  },
+  {
+   "slug": "ligaduras-loire-polo-lemieux",
+   "title": "Ligaduras Loire Polo LeMieux",
+   "description": "<p>Proteja e apoie as patas do seu cavalo durante os exercícios da forma tradicional com as nossas luxuosas Ligaduras Loire Polo. Estas ligaduras de lã para exercício premium são fabricadas com lã da mais alta qualidade para evitar a formação de bolinhas e apresentam pontas de cetim Loire e o exclusivo motivo metálico em relevo LeMieux para um toque extra de classe.</p>\n<p>Podem ser usadas sozinhas ou com as ligaduras LeMieux para uma proteção extra.</p>\n<p>As ligaduras LeMieux Loire Polo estão disponíveis em dois tamanhos (apenas nas cores disponíveis) e são vendidas em conjuntos de quatro, dentro de um estojo com fecho.</p>\n<p>As Ligaduras Loire Polo são concebidas para combinar com as Ligaduras de Sela Loire e as Capas de Proteção Loire Fly Hoods, proporcionando um visual verdadeiramente deslumbrante.</p>",
+   "excerpt": "Proteja e apoie as patas do seu cavalo durante os exercícios da forma tradicional com as nossas luxuosas Ligaduras Loire Polo.",
+   "price": 29.6,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_loirebandages_sage_hr3000x4000.webp"
+   ],
+   "categories": [
+    29
+   ],
+   "variants": [
+    {
+     "title": "Sage Green / L",
+     "options": {
+      "Cor": "Sage Green",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13343",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loirebandages_sage_hr3000x4000.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13343
+   ]
+  },
+  {
+   "slug": "manta-de-exercicio-arika-lemieux",
+   "title": "Manta de Exercício Arika LeMieux",
+   "description": "<p>Ideal para cavalos em boa forma física e tosados ??durante o aquecimento ou trabalho lento, a manta de exercício LeMieux Arika previne o frio e protege a pelagem do seu cavalo das intempéries.</p>\n<p>Criada com um corte inteligente para envolver o selim e a parte inferior da manta, sua forma permite cobrir apenas onde é necessário, possibilitando a livre movimentação da perna do cavaleiro.</p>\n<p>Faixas refletoras de segurança na parte traseira garantem que seu cavalo seja visto em condições de pouca luz. Com fecho de velcro antiaderente na cernelha e uma tira de cordão macio na parte de trás, esta manta de exercício não se levanta nem fica balançando.</p>\n<p>O tecido exterior leve, respirável e impermeável, juntamente com o forro de microfibra, trabalham em conjunto para dispersar o suor durante o exercício e oferecem uma barreira contra a chuva, ajudando a regular a temperatura e a manter o cavalo seco.</p>\n<p>Especificações técnicas</p>\n<p>Exterior impermeável e respirável<br />Forro de microfibra<br />Fecho com fita de velcro anti-fiapos na cernelha.<br />Painéis de segurança refletivos<br />cordão traseiro de filetagem</p>",
+   "excerpt": "Ideal para cavalos em boa forma física e tosados ??durante o aquecimento ou trabalho lento, a manta de exercício LeMieux Arika previne o frio e protege a pelagem do seu cavalo das intempéries.",
+   "price": 76.23,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_exercisesheet2_hr_1.webp"
+   ],
+   "categories": [
+    87
+   ],
+   "variants": [
+    {
+     "title": "Azul / M",
+     "options": {
+      "Cor": "Azul",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-14779",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_exercisesheet2_hr_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    14779
+   ]
+  },
+  {
+   "slug": "meias-de-equitacao-competition-lemieux",
+   "title": "Meias de Equitação Competition LeMieux",
+   "description": "<p>Meias de equitação leves e de contacto ultrafino da LeMieux. O tecido de baixo perfil sem costuras oferece uma compressão que melhora o ajuste das botas compridas - estas meias são tão confortáveis ??que se vai esquecer que as está a usar.</p>\n<p>Máximo conforto, design de topo e desempenho comprovado são a essência da LeMieux. Estas meias de competição não são exceção.</p>\n<p>O pé macio e fechado oferece suporte e estabilidade, enquanto a costura na parte superior garante dedos confortáveis. O topo elástico com microleve garante um impacto mínimo no ajuste da bota, eliminando distrações para que se possa concentrar no seu desempenho máximo.</p>",
+   "excerpt": "Meias de equitação leves e de contacto ultrafino da LeMieux.",
+   "price": 25.1,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_grey.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/it06226_product_competitionsocks_blossom_3.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/it06229_product_competitionsocks_dusk_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_iceblue.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025090517523299.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025090517535865.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_burgundy.webp",
+    "https://www.adocarmo.pt/imagens/produtos/2025090517572773.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06228_product_competitionsocks_aqua_1.webp"
+   ],
+   "categories": [
+    33
+   ],
+   "variants": [
+    {
+     "title": "Blossom / S",
+     "options": {
+      "Cor": "Blossom",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12483",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06226_product_competitionsocks_blossom_3.jpg",
+     "stock": null
+    },
+    {
+     "title": "Slate Grey / S",
+     "options": {
+      "Cor": "Slate Grey",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12484",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_grey.jpg",
+     "stock": null
+    },
+    {
+     "title": "Slate Grey / M",
+     "options": {
+      "Cor": "Slate Grey",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12484",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_grey.jpg",
+     "stock": null
+    },
+    {
+     "title": "Dusk / S",
+     "options": {
+      "Cor": "Dusk",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12486",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06229_product_competitionsocks_dusk_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Dusk / M",
+     "options": {
+      "Cor": "Dusk",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12486",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06229_product_competitionsocks_dusk_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Ice Blue / S",
+     "options": {
+      "Cor": "Ice Blue",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12488",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_iceblue.webp",
+     "stock": null
+    },
+    {
+     "title": "Ice Blue / M",
+     "options": {
+      "Cor": "Ice Blue",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12488",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_iceblue.webp",
+     "stock": null
+    },
+    {
+     "title": "Peony / S",
+     "options": {
+      "Cor": "Peony",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12490",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517523299.webp",
+     "stock": 0
+    },
+    {
+     "title": "Peony / M",
+     "options": {
+      "Cor": "Peony",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12490",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517523299.webp",
+     "stock": null
+    },
+    {
+     "title": "Chilli / S",
+     "options": {
+      "Cor": "Chilli",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12492",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517535865.webp",
+     "stock": 0
+    },
+    {
+     "title": "Chilli / M",
+     "options": {
+      "Cor": "Chilli",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12492",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517535865.webp",
+     "stock": null
+    },
+    {
+     "title": "Bordô / S",
+     "options": {
+      "Cor": "Bordô",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12494",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_burgundy.webp",
+     "stock": 0
+    },
+    {
+     "title": "Bordô / M",
+     "options": {
+      "Cor": "Bordô",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12494",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_competitionsocks_burgundy.webp",
+     "stock": null
+    },
+    {
+     "title": "Hunter Green / S",
+     "options": {
+      "Cor": "Hunter Green",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12496",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517572773.webp",
+     "stock": 0
+    },
+    {
+     "title": "Hunter Green / M",
+     "options": {
+      "Cor": "Hunter Green",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12496",
+     "image": "https://www.adocarmo.pt/imagens/produtos/2025090517572773.webp",
+     "stock": null
+    },
+    {
+     "title": "Aqua / S",
+     "options": {
+      "Cor": "Aqua",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-12498",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06228_product_competitionsocks_aqua_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Aqua / M",
+     "options": {
+      "Cor": "Aqua",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12498",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06228_product_competitionsocks_aqua_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    12483,
+    12484,
+    12486,
+    12488,
+    12490,
+    12492,
+    12494,
+    12496,
+    12498
+   ]
+  },
+  {
+   "slug": "orelheiras-acoustic-pro-lemieux",
+   "title": "Orelheiras Acoustic Pro LeMieux",
+   "description": "<p>O LeMieux Acoustic Pro Fly Hood possui microespuma densa e à prova de som para absorver ruídos agudos ou altos, auxiliando na concentração e no relaxamento. O tecido elástico em quatro direções contorna as orelhas do cavalo, enquanto um forro interno de bambu ultramacio garante o máximo conforto.</p>\n<p>O design largo atrás das orelhas oferece um perfil elegante e seguro sob a cabeçada. O véu de crochê feito à mão com painel de couro PU em relevo confere um toque de elegância.</p>\n<p>Adestramento britânico legal.</p>",
+   "excerpt": "O LeMieux Acoustic Pro Fly Hood possui microespuma densa e à prova de som para absorver ruídos agudos ou altos, auxiliando na concentração e no relaxamento.",
+   "price": 60.5,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_acousticproflyhood_black_angle_rt.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_acousticpro_black2_hr.webp"
+   ],
+   "categories": [
+    34
+   ],
+   "variants": [
+    {
+     "title": "M",
+     "options": {
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12590",
+     "image": null,
+     "stock": null
+    },
+    {
+     "title": "L",
+     "options": {
+      "Tamanho": "L"
+     },
+     "sku": "ADC-12590",
+     "image": null,
+     "stock": 0
+    }
+   ],
+   "source": [
+    12590
+   ]
+  },
+  {
+   "slug": "orelheiras-classic-lemieux",
+   "title": "Orelheiras Classic LeMieux",
+   "description": "<p>Os capuzes de mosca de alta qualidade da LeMieux são feitos a pensar na proteção e no estilo. Concebido numa variedade de cores, o capuz clássico para moscas é a forma ideal de completar o seu visual equestre com cores coordenadas.</p>\n<p>O véu facial 100% algodão é confecionado em croché elástico em quatro direções feito à mão e com acabamento em luxuosa trança dupla entrançada. Isso torna-o seguro e justo sob a cabeçada. O véu é finalizado com a sofisticada marca LeMieux bordada.</p>\n<p>O véu facial é complementado com tecido de elastano macio e confortável para as orelhas, concebido para proteger as orelhas do seu cavalo de moscas, pó e distrações.</p>",
+   "excerpt": "Os capuzes de mosca de alta qualidade da LeMieux são feitos a pensar na proteção e no estilo.",
+   "price": 46.35,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it05913_product_classicflyhood_lagoon_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/ddddd.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06961_product_classicflyhood_cranberry_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06960_product_classicflyhood_rosemary_1.webp"
+   ],
+   "categories": [
+    34
+   ],
+   "variants": [
+    {
+     "title": "Lagoon / L",
+     "options": {
+      "Cor": "Lagoon",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13347",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it05913_product_classicflyhood_lagoon_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / L",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13348",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06961_product_classicflyhood_cranberry_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Rosemary / M",
+     "options": {
+      "Cor": "Rosemary",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-13349",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06960_product_classicflyhood_rosemary_1.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13347,
+    13348,
+    13349
+   ]
+  },
+  {
+   "slug": "orelheiras-classic-lycra-lemieux",
+   "title": "Orelheiras Classic Lycra LeMieux",
+   "description": "<p>Os capuzes antimosquitos de alta qualidade da LeMieux são feitos com proteção e estilo em mente. Projetado em uma variedade de cores, o capuz antimosquitos Classic é a maneira ideal de completar seu visual equestre com cores coordenadas.</p>\n<p>O véu facial 100% algodão é confeccionado em crochê elástico em quatro direções à mão e possui bordas com uma luxuosa trança dupla torcida. Isso o torna seguro e justo sob a cabeçada. O véu é finalizado com o sofisticado bordado da marca LeMieux.</p>\n<p>O véu facial é complementado com tecido de elastano macio e confortável, projetado para proteger as orelhas do seu cavalo de moscas, poeira e distrações.</p>",
+   "excerpt": "Os capuzes antimosquitos de alta qualidade da LeMieux são feitos com proteção e estilo em mente.",
+   "price": 46.5,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_classicflyhood_benetton_angle_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/tracyrobertson_core23_080_copy.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_classicflyhood_iceblue_angle_hr3000x4000.webp",
+    "https://www.adocarmo.pt/imagens/produtos/tracyrobertson_core23_037_copy.webp"
+   ],
+   "categories": [
+    34
+   ],
+   "variants": [
+    {
+     "title": "Azul/Cinza / L",
+     "options": {
+      "Cor": "Azul/Cinza",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-12594",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_classicflyhood_benetton_angle_hr.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    12594,
+    12595
+   ]
+  },
+  {
+   "slug": "orelheiras-loire-lemieux",
+   "title": "Orelheiras Loire LeMieux",
+   "description": "<p>Os luxuosos capuzes de cetim Loire da LeMieux são feitos a pensar na proteção e no estilo. Concebido numa variedade de cores, o capuz Loire Fly Hood é a forma ideal de completar a sua coleção de equipamento para cavalos do Loire.</p>\n<p>O véu é confecionado em croché 100% algodão feito à mão, com elasticidade em quatro direções para um ajuste seguro sob a cabeçada. Possui acabamento em trança ou cordão. Uma elegante peça frontal em cetim apresenta o logótipo exclusivo da LeMieux como emblema.</p>\n<p>O véu é complementado com tecido de elastano macio e confortável para as orelhas do seu cavalo, concebido para proteger as orelhas do seu cavalo de moscas, pó e distrações.</p>",
+   "excerpt": "Os luxuosos capuzes de cetim Loire da LeMieux são feitos a pensar na proteção e no estilo.",
+   "price": 52.7,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it06966_product_loireflyhood_juniper_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06966_lifestyle_loireflyhood_juniper_8.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it06968_product_loireflyhood_damson_01.webp"
+   ],
+   "categories": [
+    34
+   ],
+   "variants": [
+    {
+     "title": "Juniper / XL",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "XL"
+     },
+     "sku": "ADC-13329",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06966_product_loireflyhood_juniper_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Damson / S",
+     "options": {
+      "Cor": "Damson",
+      "Tamanho": "S"
+     },
+     "sku": "ADC-13330",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it06968_product_loireflyhood_damson_01.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13329,
+    13330
+   ]
+  },
+  {
+   "slug": "orelheiras-puissance-lemieux",
+   "title": "Orelheiras Puissance LeMieux",
+   "description": "<p>Os luxuosos capuzes de cetim Loire da LeMieux são feitos com proteção e estilo em mente. Projetados em uma variedade de cores, os capuzes Loire Fly Hood são a maneira ideal de completar sua coleção de equipamentos para cavalos Loire.</p>\n<p>O véu é confeccionado em crochê 100% algodão, feito à mão, com elasticidade em quatro direções para um ajuste seguro sob a cabeçada. Possui acabamento em trança ou cordão. Uma elegante peça frontal em cetim apresenta o logotipo exclusivo da LeMieux como emblema.</p>\n<p>O véu é complementado com tecido de elastano macio e confortável, projetado para proteger as orelhas do seu cavalo de moscas, poeira e distrações.</p>",
+   "excerpt": "Os luxuosos capuzes de cetim Loire da LeMieux são feitos com proteção e estilo em mente.",
+   "price": 53.8,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_puissance_flyhood_brown_hr.webp"
+   ],
+   "categories": [
+    34
+   ],
+   "variants": [
+    {
+     "title": "Castanho / M",
+     "options": {
+      "Cor": "Castanho",
+      "Tamanho": "M"
+     },
+     "sku": "ADC-12589",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_puissance_flyhood_brown_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Castanho / L",
+     "options": {
+      "Cor": "Castanho",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-12589",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_puissance_flyhood_brown_hr.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    12589
+   ]
+  },
+  {
+   "slug": "suadouro-close-contact-square-lemieux",
+   "title": "Suadouro Close Contact Square LeMieux",
+   "description": "<p>O nosso clássico Close Contact Square foi concebido para se adaptar a selas de salto com corte frontal.</p>\n<p>Uma icónica manta de salto com o seu corte alto na cernelha e perfil varrido para trás, as nossas mantas de camurça oferecem praticidade e conforto sob a sela.</p>\n<p>O topo luxuoso, mas fácil de cuidar, com efeito camurça, é perfeito para o dia a dia. Possui um acabamento com fita adesiva inteligente da marca LeMieux, enquanto a faixa anatómica sem fricção evita deformações. O nosso forro exclusivo em mistura de bambu natural respirável absorve e controla o suor sob a sela e é naturalmente antiestático, antimicrobiano e de secagem rápida. É também extremamente confortável e seguro, minimizando a fricção mesmo em cavalos com pele sensível.</p>\n<p>Uma área de proteção da cilha durável garante uma qualidade duradoura. Os protetores de cilha incorporam canais internos com correias para oferecer mais opções de ajuste para um ajuste ideal. As abas elásticas em forma de argola em D permitem uma fixação fácil e antiderrapante à sela, deixando espaço para acessórios de treino adicionais.</p>\n<p>Combine o seu Suede Close Contact Square com um Classic Fly Hood para completar o look.</p>",
+   "excerpt": "O nosso clássico Close Contact Square foi concebido para se adaptar a selas de salto com corte frontal.",
+   "price": 45.5,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_suedecc_iceblue_hr.webp"
+   ],
+   "categories": [
+    41
+   ],
+   "variants": [
+    {
+     "title": "Ice Blue / S/M",
+     "options": {
+      "Cor": "Ice Blue",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13015",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_suedecc_iceblue_hr.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13015
+   ]
+  },
+  {
+   "slug": "suadouro-loire-classic-close-contact-lemieux",
+   "title": "Suadouro Loire Classic Close Contact LeMieux",
+   "description": "<p>Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.</p>\n<p>O topo em cetim Loire entrançado beneficia de um forro em mistura de bambu natural incrivelmente macio e respirável. O material de bambu controla o calor e dissipa-a eficientemente, mantendo o cavalo fresco sob a sela.</p>\n<p>O formato da cernelha alta reduz a pressão e melhora o ajuste da sela. As tiras elásticas da sela são mais finas no ponto de ligação com a argola em D, deixando espaço para acessórios extra.</p>\n<p>Toda a manta beneficia de uma faixa macia e sem atrito, extensivamente investigada, especialmente fabricada para contornar suavemente as extremidades. Esta nova técnica ajuda a manter o formato e o perfil perfeitos da manta de sela.</p>\n<p>A zona de proteção da cilha em pele sintética texturada é complementada por um logótipo em relevo e ostenta a tira inferior da cilha, assinatura LeMieux, com as suas presilhas interiores.</p>\n<p>Um emblema metálico exclusivo com o logótipo LeMieux num suporte de couro no canto inferior traseiro dá um toque final luxuoso.</p>",
+   "excerpt": "Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.",
+   "price": 90.6,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it07090_product_loireclassicccsquare_cranberry_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/hero_16x9_it07090_lifestyle_loireclassicccsquare_cranberry_13.webp",
+    "https://www.adocarmo.pt/imagens/produtos/au25day4_05650_3x4.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07605_product_loireclassicccsquare_benetton_01.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07606_product_loireclassicccsquare_black_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07604_product_loireclassicccsquare_chilli_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it05930_product_loireclassicclosecontactsquare_dusk_1_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07608_product_loireclassicccsquare_huntergreen_1_1_.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/it07609_product_loireclassicccsquare_iceblue_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loirememory_cc_ink_hr.jpg"
+   ],
+   "categories": [
+    41
+   ],
+   "variants": [
+    {
+     "title": "Cranberry / S/M",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13304",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07090_product_loireclassicccsquare_cranberry_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / L",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13304",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07090_product_loireclassicccsquare_cranberry_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Benetton Blue / S/M",
+     "options": {
+      "Cor": "Benetton Blue",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13307",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07605_product_loireclassicccsquare_benetton_01.webp",
+     "stock": null
+    },
+    {
+     "title": "Benetton Blue / L",
+     "options": {
+      "Cor": "Benetton Blue",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13307",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07605_product_loireclassicccsquare_benetton_01.webp",
+     "stock": null
+    },
+    {
+     "title": "Preto / S/M",
+     "options": {
+      "Cor": "Preto",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13309",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07606_product_loireclassicccsquare_black_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Preto / L",
+     "options": {
+      "Cor": "Preto",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13309",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07606_product_loireclassicccsquare_black_1.webp",
+     "stock": 0
+    },
+    {
+     "title": "Chilli / S/M",
+     "options": {
+      "Cor": "Chilli",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13311",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07604_product_loireclassicccsquare_chilli_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Dusk / L",
+     "options": {
+      "Cor": "Dusk",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13313",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it05930_product_loireclassicclosecontactsquare_dusk_1_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Hunter Green / S/M",
+     "options": {
+      "Cor": "Hunter Green",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13314",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07608_product_loireclassicccsquare_huntergreen_1_1_.jpg",
+     "stock": null
+    },
+    {
+     "title": "Hunter Green / L",
+     "options": {
+      "Cor": "Hunter Green",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13314",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07608_product_loireclassicccsquare_huntergreen_1_1_.jpg",
+     "stock": null
+    },
+    {
+     "title": "Ice Blue / L",
+     "options": {
+      "Cor": "Ice Blue",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13316",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07609_product_loireclassicccsquare_iceblue_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Ink Blue / L",
+     "options": {
+      "Cor": "Ink Blue",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13317",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loirememory_cc_ink_hr.jpg",
+     "stock": null
+    }
+   ],
+   "source": [
+    13304,
+    13307,
+    13309,
+    13311,
+    13313,
+    13314,
+    13316,
+    13317
+   ]
+  },
+  {
+   "slug": "suadouro-loire-classic-dressage-lemieux",
+   "title": "Suadouro Loire Classic Dressage LeMieux",
+   "description": "<p>Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.</p>\n<p>O topo em cetim Loire entrançado beneficia de um forro em mistura de bambu natural incrivelmente macio e respirável. O material de bambu controla o calor e dissipa-a eficientemente, mantendo o cavalo fresco sob a sela.</p>\n<p>O formato da cernelha alta reduz a pressão e melhora o ajuste da sela. As tiras elásticas da sela são mais finas no ponto de ligação com a argola em D, deixando espaço para acessórios extra.</p>\n<p>Toda a manta beneficia de uma faixa macia e sem atrito, extensivamente investigada, especialmente fabricada para contornar suavemente as extremidades. Esta nova técnica ajuda a manter o formato e o perfil perfeitos da manta de sela.</p>\n<p>A zona de proteção da cilha em pele sintética texturada é complementada por um logótipo em relevo e ostenta a tira inferior da cilha, assinatura LeMieux, com as suas presilhas interiores.</p>\n<p>Um exclusivo emblema metálico com o logótipo LeMieux num suporte de couro no canto inferior traseiro dá um toque final luxuoso.</p>",
+   "excerpt": "Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.",
+   "price": 90.6,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it07097_product_loireclassicdressagesquare_juniper_1.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/it07097_lifestyle_loireclassicdressagesquare_juniper_13.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07097_lifestyle_loireclassicdressagesquare_juniper_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_classic_sienna_hr.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_classic_navy_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/0039748_loire_classic_dressage_square_french_rose_lmit02476.jpeg"
+   ],
+   "categories": [
+    41
+   ],
+   "variants": [
+    {
+     "title": "Juniper / S/M",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13332",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07097_product_loireclassicdressagesquare_juniper_1.jpg",
+     "stock": null
+    },
+    {
+     "title": "Juniper / L",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13332",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07097_product_loireclassicdressagesquare_juniper_1.jpg",
+     "stock": null
+    },
+    {
+     "title": "Sienna / S/M",
+     "options": {
+      "Cor": "Sienna",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13334",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_classic_sienna_hr.jpg",
+     "stock": null
+    },
+    {
+     "title": "Azul-marinho / S/M",
+     "options": {
+      "Cor": "Azul-marinho",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13336",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_classic_navy_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "French Rose / L",
+     "options": {
+      "Cor": "French Rose",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-9970",
+     "image": "https://www.adocarmo.pt/imagens/produtos/0039748_loire_classic_dressage_square_french_rose_lmit02476.jpeg",
+     "stock": null,
+     "price": 97.5,
+     "price_promo": null
+    }
+   ],
+   "source": [
+    13332,
+    13334,
+    13336,
+    9970
+   ]
+  },
+  {
+   "slug": "suadouro-loire-classic-gp-lemieux",
+   "title": "Suadouro Loire Classic GP LeMieux",
+   "description": "<p>Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.</p>\n<p>O topo em cetim Loire entrançado beneficia de um forro em mistura de bambu natural incrivelmente macio e respirável. O material de bambu controla o calor e dissipa-a eficientemente, mantendo o cavalo fresco sob a sela.</p>\n<p>O formato da cernelha alta reduz a pressão e melhora o ajuste da sela. As tiras elásticas da sela são mais finas no ponto de ligação com a argola em D, deixando espaço para acessórios extra.</p>\n<p>Toda a manta beneficia de uma faixa macia e sem atrito, extensivamente investigada, especialmente fabricada para contornar suavemente as extremidades. Esta nova técnica ajuda a manter o formato e o perfil perfeitos da manta de sela.</p>\n<p>A zona de proteção da cilha em pele sintética texturada é complementada por um logótipo em relevo e ostenta a tira inferior da cilha, assinatura LeMieux, com as suas presilhas interiores.</p>\n<p>Um emblema metálico exclusivo com o logótipo LeMieux num suporte de couro no canto inferior traseiro dá um toque final luxuoso.</p>",
+   "excerpt": "Descrita como a manta de sela mais elegante alguma vez produzida pela LeMieux, a Coleção Loire emana sofisticação e estilo, ao mesmo tempo que oferece avanços técnicos.",
+   "price": 90.6,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/it07106_product_loireclassicgpsquare_cranberry_1.jpg",
+    "https://www.adocarmo.pt/imagens/produtos/it07106_lifestyle_loireclassicgpsquare_cranberry_3.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07106_lifestyle_loireclassicgpsquare_cranberry_6_1_.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07106_lifestyle_loireclassicgpsquare_cranberry_1.webp",
+    "https://www.adocarmo.pt/imagens/produtos/it07105_product_loireclassicgpsquare_juniper_1.webp"
+   ],
+   "categories": [
+    41
+   ],
+   "variants": [
+    {
+     "title": "Juniper / L",
+     "options": {
+      "Cor": "Juniper",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13326",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07105_product_loireclassicgpsquare_juniper_1.webp",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / S/M",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13327",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07106_product_loireclassicgpsquare_cranberry_1.jpg",
+     "stock": null
+    },
+    {
+     "title": "Cranberry / L",
+     "options": {
+      "Cor": "Cranberry",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13327",
+     "image": "https://www.adocarmo.pt/imagens/produtos/it07106_product_loireclassicgpsquare_cranberry_1.jpg",
+     "stock": null
+    }
+   ],
+   "source": [
+    13326,
+    13327
+   ]
+  },
+  {
+   "slug": "suadouro-loire-memory-dressage-lemieux",
+   "title": "Suadouro Loire Memory Dressage LeMieux",
+   "description": "<p>Descrita como a manta de dressage mais elegante alguma vez produzida pela LeMieux, a coleção Loire emana sofisticação e classe – exibindo estilo sem ostentação! O tecido acetinado entrançado confere um brilho deslumbrante a estas mantas, ao mesmo tempo que beneficia do forro de bambu incrivelmente macio e respirável. O material 100% natural de bambu controla o calor e o suor, absorvendo-os de forma muito eficiente. Uma gola macia de espuma viscoelástica suporta o painel frontal da sela, proporcionando estabilidade.<br />Toda a manta beneficia de uma nova faixa de camurça macia e sem atrito, extensivamente investigada, especialmente fabricada para contornar suavemente as bordas. Esta nova técnica ajuda a manter o formato perfeito da manta e o perfil da faixa.<br />A zona de proteção da cilha em pele PU texturada é complementada por um logótipo em relevo e ostenta a tradicional tira da cilha inferior, característica da LeMieux, com as suas presilhas interiores. A peça de resistência da Loire Dressage Square é o seu exclusivo emblema metálico num suporte de couro no canto inferior traseiro.</p>",
+   "excerpt": "Descrita como a manta de dressage mais elegante alguma vez produzida pela LeMieux, a coleção Loire emana sofisticação e classe – exibindo estilo sem ostentação!",
+   "price": 49.85,
+   "price_promo": null,
+   "images": [
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_memory_huntergreen_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_huntergreen4_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_huntergreen5_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loirememorydressage_azure_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loirememorydressage_ink_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_peacock_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loireclassicdressage_sage_hr.webp",
+    "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_memory_sienna_hr.webp"
+   ],
+   "categories": [
+    41
+   ],
+   "variants": [
+    {
+     "title": "Hunter Green / L",
+     "options": {
+      "Cor": "Hunter Green",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13319",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_memory_huntergreen_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Azure / L",
+     "options": {
+      "Cor": "Azure",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13320",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loirememorydressage_azure_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Ink Blue / L",
+     "options": {
+      "Cor": "Ink Blue",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13321",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loirememorydressage_ink_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Peacock / L",
+     "options": {
+      "Cor": "Peacock",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13323",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loiredressage_peacock_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Sage Green / L",
+     "options": {
+      "Cor": "Sage Green",
+      "Tamanho": "L"
+     },
+     "sku": "ADC-13324",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loireclassicdressage_sage_hr.webp",
+     "stock": null
+    },
+    {
+     "title": "Sienna / S/M",
+     "options": {
+      "Cor": "Sienna",
+      "Tamanho": "S/M"
+     },
+     "sku": "ADC-13325",
+     "image": "https://www.adocarmo.pt/imagens/produtos/lm_loiredr_memory_sienna_hr.webp",
+     "stock": null
+    }
+   ],
+   "source": [
+    13319,
+    13320,
+    13321,
+    13323,
+    13324,
+    13325
+   ]
+  }
+ ],
+ "report": {
+  "cor_esgotada": [
+   "Cabeção Versailles LeMieux: Lilac",
+   "Ligaduras Classic Polo LeMieux: Azul-marinho",
+   "Orelheiras Classic LeMieux: Lilac",
+   "Orelheiras Loire LeMieux: Benetton Blue",
+   "Orelheiras Puissance LeMieux: Preto",
+   "Suadouro Close Contact Square LeMieux: Lilac",
+   "Suadouro Close Contact Square LeMieux: Rosemary",
+   "Suadouro Loire Classic Close Contact LeMieux: Azure",
+   "Suadouro Loire Memory Dressage LeMieux: Ice Blue",
+   "Suadouro Loire Memory Dressage LeMieux: Mulberry"
+  ]
+ },
+ "skip": {}
+}
